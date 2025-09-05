@@ -1,0 +1,41 @@
+temperatures = ["37", "47", "52", "57", "62"]
+
+[treatments]
+
+all = ["sp2577", "dmso", "ogl"]
+
+control = "dmso"
+
+test = ["sp2577", "ogl"]
+
+[data_columns]
+
+dmso = [
+  "Description",
+  "Abundance Ratio: (127C) / (126) DMSO-37_1/Pool",
+  "Abundance Ratio: (130C) / (126) DMSO-47-1/Pool",
+  "Abundance Ratio: (133C) / (126) DMSO-52_1/Pool",
+  "Abundance Ratio: (128N) / (126) DMSO-57_1/Pool",
+  "Abundance Ratio: (131N) / (126) DMSO-62_1/Pool",
+  "Group ",
+]
+
+ogl = [
+  "Description",
+  "Abundance Ratio: (128C) / (126) OGC-37_1/Pool",
+  "Abundance Ratio: (131C) / (126) OGC-47-1/Pool",
+  "Abundance Ratio: (134N) / (126) OGC-52_1/Pool",
+  "Abundance Ratio: (129N) / (126) OGC-57_1/Pool",
+  "Abundance Ratio: (132N) / (126) OGC-62_1/Pool",
+  "Group ",
+]
+
+sp2577 = [
+  "Description",
+  "Abundance Ratio: (129C) / (126) 2557-37_1/Pool",
+  "Abundance Ratio: (132C) / (126) 2557-47_1/Pool",
+  "Abundance Ratio: (127N) / (126) 2557-52_1/Pool",
+  "Abundance Ratio: (130N) / (126) 2557-57_1/Pool",
+  "Abundance Ratio: (133N) / (126) 2557-62_1/Pool",
+  "Group ",
+]

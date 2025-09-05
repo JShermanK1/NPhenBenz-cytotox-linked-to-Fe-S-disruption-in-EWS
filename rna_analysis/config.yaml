@@ -1,0 +1,41 @@
+---
+filedir: ~/fes_project/rna_analysis/datasets/231204_Theisen_GSL-JS-3676
+savedir: ~/fes_project/rna_analysis
+genome:
+  name: hg38
+  path: /gpfs0/export/reference/homo_sapiens/GRCh38/ensembl/release-96/Sequence/STARIndex/2.7.9
+annotations: /gpfs0/export/reference/homo_sapiens/GRCh38/ensembl/release-96/Annotation/Genes/gtf/Homo_sapiens.GRCh38.96.chr.gtf
+samples:
+  - A673_DMSO_3
+  - A673_DMSO_5
+  - A673_DMSO_7
+  - A673_HCI_2509_4
+  - A673_HCI_2509_6
+  - A673_HCI_2509_8
+  - CMPD_15_1
+  - CMPD_15_2
+  - CMPD_15_3
+  - CMPD_19_1
+  - CMPD_19_2
+  - CMPD_19_3
+  - CMPD_20_1
+  - CMPD_20_2
+  - CMPD_20_3
+  - DMSO_1
+  - DMSO_2
+  - DMSO_3
+  - OGL_1
+  - OGL_2
+  - OGL_3
+  - iEF-1
+  - iEF-2
+  - iEF-3
+  - iEF-5
+  - iLuc-1
+  - iLuc-2
+  - iLuc-3
+  - iLuc-5
+spikeins:
+  name: ""
+  path: ""
+workflow: RNASeq
